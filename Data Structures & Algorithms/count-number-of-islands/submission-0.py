@@ -19,3 +19,4 @@ class Solution:
                     counter+=1
                     dfs(r,c)
         return counter
+#time and space complexity are O(M × N), where M is the number of rows and N is the number of columns.
