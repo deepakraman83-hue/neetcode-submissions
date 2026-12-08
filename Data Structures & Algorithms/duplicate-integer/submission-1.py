@@ -6,3 +6,5 @@ class Solution:
                 return True
             seen.add(num)
         return False
+# Time Complexity: O(N) — checks each element at most once.
+# Space Complexity: O(N) — stores up to N elements in the seen set.
