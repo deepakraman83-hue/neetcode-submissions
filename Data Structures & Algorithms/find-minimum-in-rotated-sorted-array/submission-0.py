@@ -8,5 +8,8 @@ class Solution:
             else:
                 right=mid
         return nums[left]
-     
+
+
+#time: O(log n) since we reduce the search by half
+#space: O(1) uses only constant pointer variables.
         
