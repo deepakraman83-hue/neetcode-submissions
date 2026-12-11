@@ -7,3 +7,5 @@ class Solution:
         return n
       left_sum+=nums[n]
     return -1   
+#time complexity is O(N) 
+#space complexity is O(1)
