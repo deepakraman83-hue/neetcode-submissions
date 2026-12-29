@@ -1,3 +1,7 @@
+#• Time: O(m) per operation, where m is the length of the word or prefix.
+#  Space: (O(N .L)) overall for storing N words of average length L (and O(1) auxiliary space per query).
+
+
 class TrieNode():
   def __init__(self):
     self.children={}
