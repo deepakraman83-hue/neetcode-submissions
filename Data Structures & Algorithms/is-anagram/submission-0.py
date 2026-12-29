@@ -10,5 +10,5 @@ class Solution:
 
         return count1==count2
 
-#Time : O(N)
+#Time : O(N) N being length of string
 #Space: O(1)
