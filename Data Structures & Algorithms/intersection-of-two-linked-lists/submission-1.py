@@ -11,3 +11,6 @@ class Solution:
             l1=l1.next if l1 else headB
             l2=l2.next if l2 else headA
         return l1
+
+#• Time complexity: O(m + n)
+#• Space complexity: O(1)
